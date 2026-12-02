@@ -278,6 +278,14 @@ section{padding:110px 0;position:relative}
 .plano .avista{font-size:17px;opacity:.75;margin-bottom:24px}
 .plano .btn{justify-content:space-between;width:100%;padding:24px 30px;font-size:19px}
 .plano.leve .btn{background:#fff;color:var(--preto)} .plano.leve .btn .seta{background:var(--preto);color:#fff}
+@media (min-width:961px){
+  .planos.tres{grid-template-columns:1fr 1.12fr 1fr;gap:20px}
+  .planos.tres .plano{padding:40px 28px 32px}
+  .planos.tres .plano h3{font-size:clamp(28px,2.5vw,36px)}
+  .planos.tres .plano .val{font-size:clamp(44px,4.2vw,58px)}
+  .planos.tres .plano li b{font-size:17px}
+  .planos.tres .plano .btn{padding:20px 22px;font-size:17px}
+}
 .garantia{display:flex;gap:26px;align-items:center;margin-top:30px;padding:26px 30px;border-radius:24px;background:rgba(0,0,0,.18)}
 .garantia .sel{flex:none;font:800 54px/1 "Bricolage Grotesque";width:96px;height:96px;border-radius:50%;border:3px dashed var(--amarelo);display:grid;place-items:center;color:var(--amarelo);transform:rotate(-8deg)}
 .garantia h3{font:800 22px "Bricolage Grotesque"}
@@ -576,7 +584,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <h2 class="t" style="margin-top:8px">Escolhe por onde <span class="mk am">começar</span>.</h2>
       <p class="lead" style="margin-top:16px">Pagamento seguro pela Kiwify: cartão em até 12x, Pix ou boleto. O acesso chega no seu e-mail na hora.</p>
     </div>
-    <div class="planos">
+    <div class="planos tres">
       <div class="plano leve sobe">
         <div class="topo-p"><span class="eti">só o método</span><h3>Vivendo de Vídeos Curtos</h3></div>
         <p class="voce">Você recebe:</p>
@@ -593,21 +601,35 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </div>
       <div class="plano sobe">
         <span class="tag">o mais escolhido</span>
-        <div class="topo-p"><span class="eti">pacote completo</span><h3>Os 3 treinamentos</h3></div>
+        <div class="topo-p"><span class="eti">pacote completo</span><h3>Vivendo + Claude</h3></div>
         <p class="voce">Você recebe:</p>
         <ul>
           <li><b>Vivendo de Vídeos Curtos</b><small>o método completo + bônus</small></li>
           <li><b>Tela Dividida</b><small>10 vídeos em 12 minutos, sem editar</small></li>
           <li><b>Dark com Claude + kit</b><small>o Claude caça, escreve, narra e edita pra você</small></li>
           <li><b>Grupo dos alunos</b><small>a comunidade inteira junto com você</small></li>
-          <li class="destaque"><b>Bônus: Mentoria fechada de 3h (gravada)</b><small>O que eu só falei pra quem pagou R$ 3.000. Agora liberado pra você.</small></li>
+          <li class="destaque"><b>Bônus: Mentoria fechada de 3h (gravada)</b><small>O que eu só falei pra quem pagou R$ 3.000. Só nesse pacote.</small></li>
         </ul>
         <div class="preco">
-          <div class="de">Separado: <s>R$ 627</s> · <b class="eco">economiza R$ 230</b></div>
-          <div class="val"><small>12x</small> R$ 41,06</div>
-          <div class="avista">ou R$ 397 à vista</div>
-          <a class="btn" data-checkout href="https://pay.kiwify.com.br/u1taOVg">Quero os 3 treinamentos <span class="seta"><svg><use href="#s"/></svg></span></a>
+          <div class="de">Separado: <s>R$ 494</s> · <b class="eco">+ mentoria de bônus</b></div>
+          <div class="val"><small>12x</small> R$ 46,23</div>
+          <div class="avista">ou R$ 447 à vista</div>
+          <a class="btn" data-checkout href="https://pay.kiwify.com.br/u1taOVg">Quero o pacote completo <span class="seta"><svg><use href="#s"/></svg></span></a>
           <p class="obrig">* Obrigatório ter o Claude Code pago (plano Pro) pra fazer o treinamento Dark com Claude.</p>
+        </div>
+      </div>
+      <div class="plano leve sobe">
+        <div class="topo-p"><span class="eti">só o Claude</span><h3>Dark com Claude</h3></div>
+        <p class="voce">Você recebe:</p>
+        <ul>
+          <li><b>Treinamento Dark com Claude + kit</b><small>o Claude caça o viral, escreve, narra e edita pra você</small></li>
+          <li><b>Canal dark no automático</b><small>do roteiro à postagem, sem aparecer</small></li>
+        </ul>
+        <div class="preco">
+          <div class="val"><small>12x</small> R$ 30,72</div>
+          <div class="avista">ou R$ 297 à vista</div>
+          <a class="btn" data-checkout href="https://pay.kiwify.com.br/OZkKUR2">Quero só o Claude <span class="seta"><svg><use href="#s"/></svg></span></a>
+          <p class="obrig">* Obrigatório ter o Claude Code pago (plano Pro).</p>
         </div>
       </div>
     </div>
