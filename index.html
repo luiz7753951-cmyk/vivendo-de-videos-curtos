@@ -381,6 +381,14 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .lb .cont{bottom:26px}
 }
 </style>
+<!-- Meta Pixel (portfólio Vivendo de Vídeos Curtos) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1353387430322693');
+fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-checkout]');if(!a)return;var v={'okPhJ5E':197,'u1taOVg':447,'OZkKUR2':297},c=Object.keys(v).find(function(k){return a.href.indexOf(k)>-1});fbq('trackCustom','CliqueComprar',{value:c?v[c]:0,currency:'BRL',content_ids:[c||'checkout']});});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1353387430322693&ev=PageView&noscript=1"/></noscript>
 </head>
 <body>
 <script>document.documentElement.classList.add('so-rolar')</script>
